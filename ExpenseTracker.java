@@ -17,7 +17,7 @@ public class ExpenseTracker {
         boolean running = true;
         while (running) {
         	
-            System.out.println("\n1. Add New Expense");
+            System.out.println("1. Add New Expense");
             System.out.println("2. View All Expenses");
             System.out.println("3. Generate Category Report (Total Spent)");
             System.out.println("4. Exit");
@@ -92,7 +92,7 @@ public class ExpenseTracker {
 
     // --- STEP 3: VIEW EXPENSES (READ FROM FILE) ---
     private static void viewExpenses() {
-        System.out.println("\n--- Expense History ---");
+        System.out.println("--- Expense History ---");
         System.out.println("Date       | Category   | Amount");
         System.out.println("---------------------------------");
 
